@@ -1,0 +1,114 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+coverage.xml
+*.cover
+.cache/
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data, models, and ingestion artifacts
+data/
+uploads/
+documents/
+*.db
+*.sqlite
+*.sqlite3
+*.pdf
+!tests/fixtures/**/*.pdf
+
+# Hugging Face / sentence-transformers caches
+.cache/huggingface/
+.cache/torch/
+models/
+*.bin
+*.safetensors
+*.onnx
+*.pt
+*.pth
+
+# Celery
+celerybeat-schedule
+celerybeat-schedule.*
+celerybeat.pid
+
+# Logs
+logs/
+*.log
+
+# Docker / local volumes
+qdrant_storage/
+redis_data/
+prometheus_data/
+grafana_data/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Cursor (keep shared project rules if you add them later)
+.cursor/*
+!.cursor/rules/
+!.cursor/rules/**
+
+# Misc
+*.bak
+*.tmp
+tmp/
+temp/
